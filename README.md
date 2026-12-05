@@ -6,14 +6,6 @@ A React web app that calculates your **Body Mass Index** in either US or metric 
 
 ---
 
-## 📸 Screenshots
-
-> Screenshots will be added here.
-
-<!-- ![BMI Calculator](docs/screenshot.png) -->
-
----
-
 ## ⚙️ Features
 
 - Switch between **US units** (feet.inches, pounds) and **metric units** (cm, kg)
